@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <!-- Toolbar (back button can be handled in activity) -->
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbarSubjectSessions"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="#FFFFFF"
+        app:titleTextColor="#2980B9"
+        app:navigationIconTint="#2980B9"
+        app:title="Subject Sessions" />
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_marginTop="?attr/actionBarSize"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="12dp">
+
+        <TextView
+            android:id="@+id/tvSubjectSessionsTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Subject Sessions"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#2980B9"
+            android:paddingBottom="8dp" />
+
+        <!-- SwipeRefreshLayout for pull-to-refresh (id used by activity if needed) -->
+        <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+            android:id="@+id/swipeRefreshSessions"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/rvSubjectSessions"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:paddingTop="8dp"/>
+
+                <!-- centered progress overlay -->
+                <ProgressBar
+                    android:id="@+id/progressSessions"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:layout_gravity="center"
+                    android:visibility="gone"
+                    style="?android:attr/progressBarStyleLarge" />
+
+                <!-- empty state message -->
+                <TextView
+                    android:id="@+id/tvSessionsEmpty"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:text="No sessions found"
+                    android:gravity="center"
+                    android:visibility="gone"
+                    android:textColor="#666666"/>
+            </FrameLayout>
+        </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+
+    </LinearLayout>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

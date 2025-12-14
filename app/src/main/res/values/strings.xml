@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">ClassConnect</string>
+    <string name="select_subject">Select Subject</string>
+    <string name="select_class">Select Class</string>
+    <string name="upload_timetable">Upload Timetable</string>
+
+</resources>

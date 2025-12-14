@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/dialogEditTeacherRoot"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="14dp">
+
+    <EditText
+        android:id="@+id/etEditTeacherName"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="Full name" />
+
+    <EditText
+        android:id="@+id/etEditQualification"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="Qualification"
+        android:layout_marginTop="8dp"/>
+
+    <EditText
+        android:id="@+id/etEditPassword"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="Password"
+        android:inputType="textPassword"
+        android:layout_marginTop="8dp"/>
+</LinearLayout>

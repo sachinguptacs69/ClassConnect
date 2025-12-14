@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/rootCombined"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- CLASS LIST -->
+    <LinearLayout
+        android:id="@+id/containerClassList"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:background="#F9FAFB"
+        android:padding="12dp">
+
+        <TextView
+            android:id="@+id/tvChooseClassHeader"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Select Class to Manage Subjects"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:padding="6dp"/>
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="2dp"
+            android:background="#E0E0E0"
+            android:layout_marginBottom="12dp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="8dp"
+            android:background="#F9F9F9"/>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvClassesForSubject"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"/>
+    </LinearLayout>
+
+    <!-- SUBJECT VIEW -->
+    <LinearLayout
+        android:id="@+id/containerSubjectView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="12dp"
+        android:background="#F9FAFB"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <ImageButton
+                android:id="@+id/btnBackToClasses"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="@android:color/transparent"
+                android:contentDescription="back"
+                android:src="@android:drawable/ic_media_previous" />
+
+            <TextView
+                android:id="@+id/tvSubjectClassTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Class - Section"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:paddingLeft="8dp"/>
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnAddSubjectInView"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Add Subject"
+            android:textAllCaps="false"
+            android:textColor="@android:color/white"
+            app:backgroundTint="#2980B9"
+            android:layout_marginBottom="16dp"
+            android:elevation="4dp"
+            app:cornerRadius="0dp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="8dp"
+            android:background="#DDDDDD"/>
+
+        <TextView
+            android:id="@+id/tvSubjectsHeader"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Subjects"
+            android:paddingTop="8dp"
+            android:textStyle="bold"/>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvSubjects"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:paddingTop="6dp"/>
+
+    </LinearLayout>
+</FrameLayout>

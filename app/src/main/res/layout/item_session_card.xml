@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="6dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="6dp"
+    android:foreground="?android:attr/selectableItemBackground">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="12dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#FFFFFF">
+
+        <TextView
+            android:id="@+id/tvCardOtp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="OTP: 123456"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#2980B9"/>
+
+        <TextView
+            android:id="@+id/tvCardCounts"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Present: 0   Absent: 0"
+            android:layout_marginTop="6dp"/>
+
+        <TextView
+            android:id="@+id/tvCardPercent"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Present%: 0%"
+            android:layout_marginTop="4dp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/tvCardCreated"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Created: -"
+            android:layout_marginTop="6dp"
+            android:textSize="12sp"
+            android:textColor="#666"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp">
+
+            <Button
+                android:id="@+id/btnCardOpen"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="Open"
+                android:backgroundTint="#2980B9"
+                android:textColor="#FFFFFF" />
+
+            <Button
+                android:id="@+id/btnCardFinalize"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:layout_height="wrap_content"
+                android:text="Finalize"
+                android:backgroundTint="#F39C12"
+                android:textColor="#FFFFFF" />
+
+            <Button
+                android:id="@+id/btnCardDelete"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:layout_height="wrap_content"
+                android:text="Delete"
+                android:backgroundTint="#E74C3C"
+                android:textColor="#FFFFFF" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

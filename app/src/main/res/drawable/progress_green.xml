@@ -1,0 +1,25 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@android:id/background">
+        <shape android:shape="rectangle">
+            <size android:height="6dp"/>
+            <solid android:color="#e9ecef" />
+            <corners android:radius="6dp"/>
+        </shape>
+    </item>
+
+    <item android:id="@android:id/secondaryProgress">
+        <shape android:shape="rectangle">
+            <size android:height="6dp"/>
+            <solid android:color="#d6f6ea"/>
+            <corners android:radius="6dp"/>
+        </shape>
+    </item>
+
+    <item android:id="@android:id/progress">
+        <shape android:shape="rectangle">
+            <size android:height="6dp"/>
+            <solid android:color="#2ecc71"/>
+            <corners android:radius="6dp"/>
+        </shape>
+    </item>
+</layer-list>

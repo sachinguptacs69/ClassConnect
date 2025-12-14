@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:text="Export Attendance (CSV)"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#2980B9"
+            android:layout_marginBottom="12dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Select Class" />
+        <Spinner
+            android:id="@+id/spExportClass"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"/>
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Start Date" />
+        <Button
+            android:id="@+id/btnStartDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Select start date" />
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="End Date" android:layout_marginTop="8dp"/>
+        <Button
+            android:id="@+id/btnEndDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Select end date" />
+
+        <TextView
+            android:id="@+id/tvNote"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Note: range inclusive. Leave dates blank to export all."
+            android:textColor="#666666"
+            android:layout_marginTop="8dp"
+            android:textSize="12sp"/>
+
+        <Button
+            android:id="@+id/btnExport"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Export CSV"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="#2980B9"
+            android:textColor="#FFFFFF"/>
+
+        <ProgressBar
+            android:id="@+id/progExport"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_gravity="center"
+            android:visibility="gone"
+            style="?android:attr/progressBarStyleLarge"
+            android:layout_marginTop="16dp"/>
+    </LinearLayout>
+</ScrollView>

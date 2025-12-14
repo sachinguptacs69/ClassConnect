@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/itemTimetableRow"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <TextView
+        android:id="@+id/tvTTName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Timetable.pdf"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:maxLines="2"
+        android:ellipsize="end"
+        android:textColor="#212121"/>
+
+    <TextView
+        android:id="@+id/tvTTMeta"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Regular • By: Teacher • 01 Jan 2025 12:00"
+        android:textSize="12sp"
+        android:layout_marginTop="6dp"
+        android:textColor="#6D6D6D"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="10dp">
+
+        <Button
+            android:id="@+id/btnViewTT"
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_weight="1"
+            android:text="Open / Download"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/bg_btn_primary_ripple"
+            android:paddingLeft="12dp"
+            android:paddingRight="12dp"
+            android:layout_marginEnd="8dp"
+            android:backgroundTint="@color/blue"/>
+
+        <ImageButton
+            android:id="@+id/btnDeleteTT"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:src="@android:drawable/ic_menu_delete"
+            android:contentDescription="Delete"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:tint="#2980B9"
+            android:visibility="gone"/>
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="12dp"
+        android:background="?android:attr/listDivider"/>
+</LinearLayout>

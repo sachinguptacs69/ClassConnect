@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.classconnect">
+
+    <!-- Network permissions (required for Firestore / REST / image loading etc.) -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <!-- Location permissions (for geo-locked OTP attendance) -->
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <!-- Optional (use only if you need background location): -->
+    <!-- <uses-permission android:name="android.permission.ACCESS_BACKGROUND_LOCATION" /> -->
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.ClassConnect">
+
+        <!-- Launcher (admin login as entry point) -->
+        <activity
+            android:name=".adminlogin.LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Admin auth -->
+        <activity android:name=".adminlogin.SignupActivity" android:exported="true" />
+        <activity android:name=".adminlogin.ForgotPasswordActivity" android:exported="true" />
+
+        <!-- Dashboards -->
+        <activity android:name=".admindashboard.AdminDashboardActivity" android:exported="true" />
+        <activity android:name=".MainActivity" android:exported="true" />
+
+        <!-- Admin modules -->
+        <activity android:name=".admindashboard.addclass.CreateClassActivity" android:exported="false" />
+        <activity android:name=".admindashboard.AddTeacherActivity" android:exported="false" />
+        <activity android:name=".admindashboard.AddStudentActivity" android:exported="false" />
+        <activity android:name=".admindashboard.ClassDetailsActivity" android:exported="false" />
+        <activity android:name=".admindashboard.AddSubjectActivity" android:exported="false" />
+
+        <!-- Teacher / User flows -->
+        <activity android:name=".login_user.UserLoginActivity" android:exported="true" />
+        <activity android:name=".teacherdashboard.TeacherDashboardActivity" android:exported="true" />
+        <activity android:name=".teacherdashboard.TeacherClassActivity" android:exported="true" />
+        <activity android:name=".teacherdashboard.TeacherAttendanceActivity" android:exported="false" />
+        <activity android:name=".teacherdashboard.AttendanceStudentListActivity" android:exported="false" />
+
+        <!-- Student -->
+        <activity android:name=".studentdashboard.StudentDashboardActivity" android:exported="true"/>
+        <activity android:name=".studentdashboard.ChangePasswordActivity" android:exported="false" />
+
+        <!-- New student attendance screens you will add -->
+        <activity android:name=".studentdashboard.StudentAttendanceActivity" android:exported="false" />
+        <activity android:name=".studentdashboard.SubjectSessionsActivity" android:exported="false" />
+        <activity android:name=".admindashboard.AdminExportAttendanceActivity" android:exported="false" />
+        <activity android:name=".teacherdashboard.TeacherNotesActivity" android:exported="false"/>
+        <activity android:name=".studentdashboard.StudentNotesActivity" android:exported="false"/>
+
+        <activity android:name=".teacherdashboard.TeacherTimetableActivity" />
+        <activity android:name=".studentdashboard.StudentTimetableActivity" />
+
+    </application>
+</manifest>

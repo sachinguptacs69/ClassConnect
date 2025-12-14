@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "49191338942",
+    "project_id": "classconnect1-b10c0",
+    "storage_bucket": "classconnect1-b10c0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:49191338942:android:11ee30613f3ad0bffb6fef",
+        "android_client_info": {
+          "package_name": "com.example.classconnect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKA4h_PV_Hy_8r-IlpbvqtOnPrsi7wH3k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
